@@ -23,7 +23,7 @@ builder.Services.AddCors(options =>
             .WithOrigins(
                 "http://localhost:5173",
                 "http://localhost:5174",
-                "https://creatorservice-eya9aydsb2gqc8a9.swedencentral-01.azurewebsites.net"
+                "https://lemon-bush-0a5087a03.7.azurestaticapps.net/login"
             )
             .AllowAnyHeader()
             .AllowAnyMethod();
