@@ -46,6 +46,9 @@ public class CreatorController(ICreatorService creatorService) : ControllerBase
     [HttpPut("{id}")]
     public async Task<IActionResult> Update(string id, UpdateCreatorRequest request)
     {
+        if (!ModelState.IsValid)
+            return BadRequest(ModelState);
+
         var result = await _creatorService.UpdateCreatorAsync(id, request);
 
         return result.Success
