@@ -17,7 +17,8 @@ public class CreatorService(ICreatorRepository creatorRepository) : ICreatorServ
             Age = request.Age,
             Location = request.Location,
             Interests = request.Interests,
-            Notes = request.Notes
+            Notes = request.Notes,
+            ImageUrl = request.ImageUrl
         };
 
         var result = await _creatorRepository.AddAsync(entity);
@@ -91,6 +92,7 @@ public class CreatorService(ICreatorRepository creatorRepository) : ICreatorServ
         entity.Location = request.Location ?? entity.Location;
         entity.Interests = request.Interests ?? entity.Interests;
         entity.Notes = request.Notes ?? entity.Notes;
+        entity.ImageUrl = request.ImageUrl ?? entity.ImageUrl;
         entity.UpdatedAt = DateTime.UtcNow;
 
         var updateResult = await _creatorRepository.UpdateAsync(entity);
@@ -130,6 +132,7 @@ public class CreatorService(ICreatorRepository creatorRepository) : ICreatorServ
             Location = entity.Location,
             Interests = entity.Interests,
             Notes = entity.Notes,
+            ImageUrl = entity.ImageUrl,
             CreatedAt = entity.CreatedAt,
             UpdatedAt = entity.UpdatedAt
         };
