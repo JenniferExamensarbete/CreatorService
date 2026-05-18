@@ -11,5 +11,7 @@ public class UpdateCreatorRequest
     public string? Interests { get; set; }
 
     public string? Notes { get; set; }
+
+    public string? ImageUrl { get; set; }
 }
 

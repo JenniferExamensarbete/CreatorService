@@ -8,6 +8,7 @@ public class Creator
     public string? Location { get; set; }
     public string? Interests { get; set; }
     public string? Notes { get; set; }
+    public string? ImageUrl { get; set; }
     public DateTime CreatedAt { get; set; }
     public DateTime UpdatedAt { get; set; }
 }
